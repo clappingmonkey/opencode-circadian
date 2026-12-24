@@ -3,7 +3,7 @@
 min_version = "2026.7.12"
 
 [tools]
-prek = "0.6.1"
+prek = "0.6.2"
 
 [settings]
 lockfile = true
